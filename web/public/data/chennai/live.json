@@ -272,6 +272,54 @@
    }
   },
   {
+   "granule": "NISAR_L2_PR_GCOV_036_084_A_008_4005_DHDH_A_20261123T001628_20261123T001702_P05036_N_F_J_001",
+   "track": 84,
+   "date": "2026-11-23",
+   "product": "PR",
+   "mode": "DHDH",
+   "acquired": "2026-11-23T00:16:28Z",
+   "available": "2026-11-29T10:06:04Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-11-23T08:08:08Z",
+   "detected": "2026-11-29T17:55:36Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-11-29T17:55:40Z",
+   "processing_end": "2026-11-29T17:57:17Z",
+   "flood_km2": 1.7,
+   "latency_h": {
+    "acquired_to_available": 153.83,
+    "acquired_to_first_product": 7.86,
+    "available_to_detected": 7.83,
+    "processing": 0.03,
+    "acquired_to_map": 161.68
+   }
+  },
+  {
+   "granule": "NISAR_L2_PR_GCOV_036_149_D_082_4005_DHDH_A_20261127T131104_20261127T131135_P05036_N_F_J_001",
+   "track": 149,
+   "date": "2026-11-27",
+   "product": "PR",
+   "mode": "DHDH",
+   "acquired": "2026-11-27T13:11:04Z",
+   "available": "2026-11-29T17:09:55Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-11-29T17:09:55Z",
+   "detected": "2026-11-29T17:55:36Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-11-29T17:57:17Z",
+   "processing_end": "2026-11-29T17:59:02Z",
+   "flood_km2": 2.4,
+   "latency_h": {
+    "acquired_to_available": 51.98,
+    "acquired_to_first_product": 51.98,
+    "available_to_detected": 0.76,
+    "processing": 0.03,
+    "acquired_to_map": 52.8
+   }
+  },
+  {
    "granule": "NISAR_L2_UR_GCOV_036_156_A_008_4005_DHDH_A_20261128T000828_20261128T000843_P05036_F_P_J_001",
    "track": 156,
    "date": "2026-11-28",
@@ -296,7 +344,7 @@
    }
   }
  ],
- "checked_at": "2026-11-28T07:55:17Z",
+ "checked_at": "2026-11-29T17:55:36Z",
  "tracks": [
   84,
   149,
@@ -308,6 +356,6 @@
   "acquired": "2026-11-28T00:08:28Z",
   "product": "UR"
  },
- "new_this_check": 1,
+ "new_this_check": 2,
  "status": "Flood map generated"
 }
