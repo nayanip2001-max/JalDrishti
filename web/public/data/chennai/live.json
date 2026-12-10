@@ -366,20 +366,68 @@
     "processing": 0.04,
     "acquired_to_map": 148.31
    }
+  },
+  {
+   "granule": "NISAR_L2_UR_GCOV_037_149_D_082_2005_QPDH_A_20261209T131102_20261209T131136_P05036_F_F_J_001",
+   "track": 149,
+   "date": "2026-12-09",
+   "product": "UR",
+   "mode": "QPDH",
+   "acquired": "2026-12-09T13:11:02Z",
+   "available": "2026-12-10T00:10:59Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-12-10T00:10:59Z",
+   "detected": "2026-12-10T09:44:11Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-12-10T09:44:15Z",
+   "processing_end": "2026-12-10T09:46:02Z",
+   "flood_km2": 31.1,
+   "latency_h": {
+    "acquired_to_available": 11.0,
+    "acquired_to_first_product": 11.0,
+    "available_to_detected": 9.55,
+    "processing": 0.03,
+    "acquired_to_map": 20.58
+   }
+  },
+  {
+   "granule": "NISAR_L2_UR_GCOV_037_156_A_008_4005_DHDH_A_20261210T000829_20261210T000844_P05036_F_P_J_001",
+   "track": 156,
+   "date": "2026-12-10",
+   "product": "UR",
+   "mode": "DHDH",
+   "acquired": "2026-12-10T00:08:29Z",
+   "available": "2026-12-10T07:57:29Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-12-10T07:57:29Z",
+   "detected": "2026-12-10T09:44:11Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-12-10T09:46:02Z",
+   "processing_end": "2026-12-10T09:47:57Z",
+   "flood_km2": 4.6,
+   "latency_h": {
+    "acquired_to_available": 7.82,
+    "acquired_to_first_product": 7.82,
+    "available_to_detected": 1.78,
+    "processing": 0.03,
+    "acquired_to_map": 9.66
+   }
   }
  ],
- "checked_at": "2026-12-04T04:24:39Z",
+ "checked_at": "2026-12-10T09:44:11Z",
  "tracks": [
   84,
   149,
   156
  ],
  "latest_observation": {
-  "granule": "NISAR_L2_PR_GCOV_036_156_A_008_4005_DHDH_A_20261128T000828_20261128T000843_P05036_N_P_J_001",
+  "granule": "NISAR_L2_UR_GCOV_037_156_A_008_4005_DHDH_A_20261210T000829_20261210T000844_P05036_F_P_J_001",
   "track": 156,
-  "acquired": "2026-11-28T00:08:28Z",
-  "product": "PR"
+  "acquired": "2026-12-10T00:08:29Z",
+  "product": "UR"
  },
- "new_this_check": 1,
+ "new_this_check": 2,
  "status": "Flood map generated"
 }
