@@ -1664,92 +1664,92 @@
    "mode": "QPDH",
    "method": "v2-lgbm",
    "areas_km2": {
-    "dry": 1820.8,
-    "permanent / pre-existing water": 503.2,
-    "flood (open water)": 27.7,
-    "possible flood (open water)": 80.2,
-    "flooded vegetation": 3.4,
-    "possible flooded vegetation": 9.0,
-    "uncertain": 60.5
+    "dry": 1861.6,
+    "permanent / pre-existing water": 504.7,
+    "flood (open water)": 15.1,
+    "possible flood (open water)": 62.1,
+    "flooded vegetation": 1.9,
+    "possible flooded vegetation": 7.7,
+    "uncertain": 52.9
    },
    "exposure": {
     "low": {
-     "people": 42075,
-     "cropland_km2": 8.1,
-     "builtup_km2": 0.14,
-     "roads_km": 19.1,
-     "rail_km": 1.5
+     "people": 13348,
+     "cropland_km2": 4.8,
+     "builtup_km2": 0.01,
+     "roads_km": 2.9,
+     "rail_km": 0.5
     },
     "high": {
-     "people": 148159,
-     "cropland_km2": 36.7,
-     "builtup_km2": 1.93,
-     "roads_km": 62.0,
-     "rail_km": 5.6
+     "people": 73844,
+     "cropland_km2": 25.2,
+     "builtup_km2": 1.48,
+     "roads_km": 18.8,
+     "rail_km": 2.1
     },
     "districts": {
      "Chengalputtu": {
       "low": {
-       "people": 5996,
-       "cropland_km2": 1.4,
-       "builtup_km2": 0.01,
-       "roads_km": 2.8,
+       "people": 1446,
+       "cropland_km2": 0.7,
+       "builtup_km2": 0.0,
+       "roads_km": 0.5,
        "rail_km": 0.0
       },
       "high": {
-       "people": 22623,
-       "cropland_km2": 7.5,
-       "builtup_km2": 0.27,
-       "roads_km": 10.1,
+       "people": 9303,
+       "cropland_km2": 4.5,
+       "builtup_km2": 0.21,
+       "roads_km": 3.5,
        "rail_km": 0.0
       }
      },
      "Chennai": {
       "low": {
-       "people": 4959,
+       "people": 1871,
        "cropland_km2": 0.1,
-       "builtup_km2": 0.04,
-       "roads_km": 2.0,
-       "rail_km": 0.9
+       "builtup_km2": 0.01,
+       "roads_km": 0.4,
+       "rail_km": 0.3
       },
       "high": {
-       "people": 15047,
-       "cropland_km2": 0.3,
-       "builtup_km2": 0.1,
-       "roads_km": 5.7,
-       "rail_km": 2.6
+       "people": 7714,
+       "cropland_km2": 0.2,
+       "builtup_km2": 0.03,
+       "roads_km": 1.7,
+       "rail_km": 0.9
       }
      },
      "Kancheepuram": {
       "low": {
-       "people": 14031,
-       "cropland_km2": 2.3,
-       "builtup_km2": 0.04,
-       "roads_km": 4.6,
-       "rail_km": 0.1
+       "people": 4721,
+       "cropland_km2": 1.4,
+       "builtup_km2": 0.0,
+       "roads_km": 0.7,
+       "rail_km": 0.0
       },
       "high": {
-       "people": 50350,
-       "cropland_km2": 10.4,
-       "builtup_km2": 1.27,
-       "roads_km": 14.2,
-       "rail_km": 0.6
+       "people": 26695,
+       "cropland_km2": 7.9,
+       "builtup_km2": 1.14,
+       "roads_km": 4.5,
+       "rail_km": 0.1
       }
      },
      "Thiruvallur": {
       "low": {
-       "people": 17024,
-       "cropland_km2": 4.2,
-       "builtup_km2": 0.05,
-       "roads_km": 9.7,
-       "rail_km": 0.5
+       "people": 5238,
+       "cropland_km2": 2.6,
+       "builtup_km2": 0.0,
+       "roads_km": 1.3,
+       "rail_km": 0.2
       },
       "high": {
-       "people": 59989,
-       "cropland_km2": 18.5,
-       "builtup_km2": 0.29,
-       "roads_km": 31.9,
-       "rail_km": 2.4
+       "people": 29960,
+       "cropland_km2": 12.5,
+       "builtup_km2": 0.1,
+       "roads_km": 9.0,
+       "rail_km": 1.1
       }
      }
     }
@@ -1762,7 +1762,7 @@
    ],
    "sar": "sar/T149_2026-12-09.webp",
    "obs": {
-    "granule": "NISAR_L2_UR_GCOV_037_149_D_082_2005_QPDH_A_20261209T131102_20261209T131136_P05036_F_F_J_001",
+    "granule": "NISAR_L2_PR_GCOV_037_149_D_082_2005_QPDH_A_20261209T131102_20261209T131136_P05036_N_F_J_001",
     "direction": "Descending",
     "frame": 82,
     "polarisations": [
@@ -1772,51 +1772,51 @@
      "VV"
     ],
     "native_resolution": "20 m",
-    "product": "NISAR L2 GCOV Urgent Response (low-latency), frequency A",
-    "product_type": "UR",
+    "product": "NISAR L2 GCOV (provisional v1), frequency A",
+    "product_type": "PR",
     "quantity": "RTC \u03b3\u2070 (terrain-flattened backscatter), dB",
     "processing": "20 m grid, 5\u00d75 Lee filter",
-    "asf_url": "https://search.asf.alaska.edu/#/?searchType=List%20Search&searchList=NISAR_L2_UR_GCOV_037_149_D_082_2005_QPDH_A_20261209T131102_20261209T131136_P05036_F_F_J_001"
+    "asf_url": "https://search.asf.alaska.edu/#/?searchType=List%20Search&searchList=NISAR_L2_PR_GCOV_037_149_D_082_2005_QPDH_A_20261209T131102_20261209T131136_P05036_N_F_J_001"
    },
    "prob_hist": {
     "bins": 20,
     "km2": [
-     1907.7,
-     179.3,
-     87.9,
-     54.5,
-     39.3,
-     31.2,
-     22.9,
-     19.2,
-     17.7,
-     23.6,
-     32.5,
-     13.0,
-     12.2,
-     11.4,
-     10.9,
-     10.3,
-     9.6,
-     8.7,
-     7.6,
-     5.3
+     1963.2,
+     185.1,
+     84.9,
+     49.7,
+     35.1,
+     27.8,
+     19.3,
+     15.8,
+     14.6,
+     22.5,
+     29.0,
+     9.9,
+     9.1,
+     8.4,
+     7.7,
+     6.9,
+     6.1,
+     5.3,
+     4.0,
+     1.7
     ],
-    "confident_share": 0.259
+    "confident_share": 0.196
    },
    "ev3": "ev/T149_2026-12-09_3.png",
    "live": {
     "acquired": "2026-12-09T13:11:02Z",
-    "available": "2026-12-10T00:10:59Z",
-    "processing_end": "2026-12-10T09:46:02Z",
+    "available": "2026-12-11T14:10:51Z",
+    "processing_end": "2026-12-11T23:40:45Z",
     "latency_h": {
-     "acquired_to_available": 11.0,
+     "acquired_to_available": 49.0,
      "acquired_to_first_product": 11.0,
-     "available_to_detected": 9.55,
-     "processing": 0.03,
-     "acquired_to_map": 20.58
+     "available_to_detected": 9.45,
+     "processing": 0.04,
+     "acquired_to_map": 58.5
     },
-    "product": "UR"
+    "product": "PR"
    }
   },
   {
