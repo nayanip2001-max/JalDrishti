@@ -934,6 +934,162 @@
    }
   },
   {
+   "id": "T084_2026-12-17",
+   "track": 84,
+   "date": "2026-12-17",
+   "kind": "post",
+   "refs": [
+    "2026-06-20",
+    "2026-07-02",
+    "2026-07-14",
+    "2026-07-26",
+    "2026-08-19",
+    "2026-08-31",
+    "2026-09-12",
+    "2026-09-24",
+    "2026-10-06"
+   ],
+   "mode": "DHDH",
+   "method": "v2-lgbm",
+   "areas_km2": {
+    "dry": 1068.7,
+    "permanent / pre-existing water": 49.6,
+    "flood (open water)": 1.2,
+    "possible flood (open water)": 40.3,
+    "flooded vegetation": 0.6,
+    "possible flooded vegetation": 2.5,
+    "uncertain": 12.9
+   },
+   "exposure": {
+    "low": {
+     "people": 1238,
+     "cropland_km2": 0.2,
+     "builtup_km2": 0.0,
+     "roads_km": 1.0,
+     "rail_km": 0.0
+    },
+    "high": {
+     "people": 29520,
+     "cropland_km2": 18.8,
+     "builtup_km2": 0.62,
+     "roads_km": 16.7,
+     "rail_km": 0.2
+    },
+    "districts": {
+     "Chengalputtu": {
+      "low": {
+       "people": 423,
+       "cropland_km2": 0.1,
+       "builtup_km2": 0.0,
+       "roads_km": 0.2,
+       "rail_km": 0.0
+      },
+      "high": {
+       "people": 9911,
+       "cropland_km2": 6.6,
+       "builtup_km2": 0.16,
+       "roads_km": 6.3,
+       "rail_km": 0.0
+      }
+     },
+     "Kancheepuram": {
+      "low": {
+       "people": 363,
+       "cropland_km2": 0.0,
+       "builtup_km2": 0.0,
+       "roads_km": 0.2,
+       "rail_km": 0.0
+      },
+      "high": {
+       "people": 11203,
+       "cropland_km2": 6.2,
+       "builtup_km2": 0.4,
+       "roads_km": 3.2,
+       "rail_km": 0.1
+      }
+     },
+     "Thiruvallur": {
+      "low": {
+       "people": 452,
+       "cropland_km2": 0.0,
+       "builtup_km2": 0.0,
+       "roads_km": 0.6,
+       "rail_km": 0.0
+      },
+      "high": {
+       "people": 8406,
+       "cropland_km2": 6.1,
+       "builtup_km2": 0.06,
+       "roads_km": 7.2,
+       "rail_km": 0.1
+      }
+     }
+    }
+   },
+   "cls": "cls/T084_2026-12-17.webp",
+   "prob": "prob/T084_2026-12-17.webp",
+   "ev": [
+    "ev/T084_2026-12-17_1.png",
+    "ev/T084_2026-12-17_2.png"
+   ],
+   "sar": "sar/T084_2026-12-17.webp",
+   "obs": {
+    "granule": "NISAR_L2_UR_GCOV_038_084_A_008_4005_DHDH_A_20261217T001629_20261217T001704_P05036_F_F_J_001",
+    "direction": "Ascending",
+    "frame": 8,
+    "polarisations": [
+     "HH",
+     "HV"
+    ],
+    "native_resolution": "10 m (multilooked 2\u00d72 to 20 m)",
+    "product": "NISAR L2 GCOV Urgent Response (low-latency), frequency A",
+    "product_type": "UR",
+    "quantity": "RTC \u03b3\u2070 (terrain-flattened backscatter), dB",
+    "processing": "20 m grid, 5\u00d75 Lee filter",
+    "asf_url": "https://search.asf.alaska.edu/#/?searchType=List%20Search&searchList=NISAR_L2_UR_GCOV_038_084_A_008_4005_DHDH_A_20261217T001629_20261217T001704_P05036_F_F_J_001"
+   },
+   "prob_hist": {
+    "bins": 20,
+    "km2": [
+     986.9,
+     56.3,
+     21.3,
+     11.1,
+     17.5,
+     20.7,
+     4.2,
+     3.0,
+     3.1,
+     6.9,
+     40.1,
+     0.8,
+     0.7,
+     0.6,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.3
+    ],
+    "confident_share": 0.04
+   },
+   "ev3": "ev/T084_2026-12-17_3.png",
+   "live": {
+    "acquired": "2026-12-17T00:16:29Z",
+    "available": "2026-12-17T07:50:32Z",
+    "processing_end": "2026-12-17T13:16:06Z",
+    "latency_h": {
+     "acquired_to_available": 7.57,
+     "acquired_to_first_product": 7.57,
+     "available_to_detected": 5.39,
+     "processing": 0.04,
+     "acquired_to_map": 12.99
+    },
+    "product": "UR"
+   }
+  },
+  {
    "id": "T149_2026-10-10_nullTest",
    "track": 149,
    "date": "2026-10-10",
