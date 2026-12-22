@@ -510,20 +510,68 @@
     "processing": 0.04,
     "acquired_to_map": 12.99
    }
+  },
+  {
+   "granule": "NISAR_L2_PR_GCOV_038_084_A_008_4005_DHDH_A_20261217T001629_20261217T001704_P05036_N_F_J_001",
+   "track": 84,
+   "date": "2026-12-17",
+   "product": "PR",
+   "mode": "DHDH",
+   "acquired": "2026-12-17T00:16:29Z",
+   "available": "2026-12-21T18:50:21Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-12-17T07:50:32Z",
+   "detected": "2026-12-22T02:42:20Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-12-22T02:42:24Z",
+   "processing_end": "2026-12-22T02:44:43Z",
+   "flood_km2": 1.7,
+   "latency_h": {
+    "acquired_to_available": 114.56,
+    "acquired_to_first_product": 7.57,
+    "available_to_detected": 7.87,
+    "processing": 0.04,
+    "acquired_to_map": 122.47
+   }
+  },
+  {
+   "granule": "NISAR_L2_UR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_F_F_J_001",
+   "track": 149,
+   "date": "2026-12-21",
+   "product": "UR",
+   "mode": "QPDH",
+   "acquired": "2026-12-21T13:11:02Z",
+   "available": "2026-12-21T23:59:31Z",
+   "available_source": "NASA CMR insert time",
+   "first_available": "2026-12-21T23:59:31Z",
+   "detected": "2026-12-22T02:42:20Z",
+   "status": "Flood map generated",
+   "attempts": 1,
+   "processing_start": "2026-12-22T02:44:43Z",
+   "processing_end": "2026-12-22T02:46:51Z",
+   "flood_km2": 9.5,
+   "latency_h": {
+    "acquired_to_available": 10.81,
+    "acquired_to_first_product": 10.81,
+    "available_to_detected": 2.71,
+    "processing": 0.04,
+    "acquired_to_map": 13.6
+   }
   }
  ],
- "checked_at": "2026-12-17T13:13:51Z",
+ "checked_at": "2026-12-22T02:42:20Z",
  "tracks": [
   84,
   149,
   156
  ],
  "latest_observation": {
-  "granule": "NISAR_L2_UR_GCOV_038_084_A_008_4005_DHDH_A_20261217T001629_20261217T001704_P05036_F_F_J_001",
-  "track": 84,
-  "acquired": "2026-12-17T00:16:29Z",
+  "granule": "NISAR_L2_UR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_F_F_J_001",
+  "track": 149,
+  "acquired": "2026-12-21T13:11:02Z",
   "product": "UR"
  },
- "new_this_check": 1,
+ "new_this_check": 2,
  "status": "Flood map generated"
 }
