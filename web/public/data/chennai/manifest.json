@@ -1994,92 +1994,92 @@
    "mode": "QPDH",
    "method": "v2-lgbm",
    "areas_km2": {
-    "dry": 2261.9,
-    "permanent / pre-existing water": 124.6,
-    "flood (open water)": 7.7,
-    "possible flood (open water)": 39.2,
-    "flooded vegetation": 1.8,
-    "possible flooded vegetation": 6.6,
-    "uncertain": 35.2
+    "dry": 2262.4,
+    "permanent / pre-existing water": 127.0,
+    "flood (open water)": 7.1,
+    "possible flood (open water)": 32.9,
+    "flooded vegetation": 1.4,
+    "possible flooded vegetation": 7.0,
+    "uncertain": 38.6
    },
    "exposure": {
     "low": {
-     "people": 7298,
-     "cropland_km2": 1.6,
+     "people": 4108,
+     "cropland_km2": 1.4,
      "builtup_km2": 0.0,
-     "roads_km": 3.1,
-     "rail_km": 0.2
+     "roads_km": 2.0,
+     "rail_km": 0.1
     },
     "high": {
-     "people": 44370,
-     "cropland_km2": 15.6,
+     "people": 29597,
+     "cropland_km2": 12.2,
      "builtup_km2": 1.05,
-     "roads_km": 22.9,
-     "rail_km": 1.3
+     "roads_km": 17.1,
+     "rail_km": 0.9
     },
     "districts": {
      "Chengalputtu": {
       "low": {
-       "people": 1226,
+       "people": 677,
        "cropland_km2": 0.5,
        "builtup_km2": 0.0,
        "roads_km": 0.5,
        "rail_km": 0.0
       },
       "high": {
-       "people": 8577,
-       "cropland_km2": 4.4,
-       "builtup_km2": 0.17,
-       "roads_km": 4.1,
+       "people": 5712,
+       "cropland_km2": 3.7,
+       "builtup_km2": 0.19,
+       "roads_km": 4.2,
        "rail_km": 0.0
       }
      },
      "Chennai": {
       "low": {
-       "people": 852,
+       "people": 371,
        "cropland_km2": 0.0,
        "builtup_km2": 0.0,
-       "roads_km": 0.6,
-       "rail_km": 0.2
+       "roads_km": 0.2,
+       "rail_km": 0.1
       },
       "high": {
-       "people": 3770,
+       "people": 1690,
        "cropland_km2": 0.0,
        "builtup_km2": 0.0,
-       "roads_km": 2.6,
+       "roads_km": 1.0,
        "rail_km": 0.4
       }
      },
      "Kancheepuram": {
       "low": {
-       "people": 1957,
+       "people": 959,
        "cropland_km2": 0.1,
        "builtup_km2": 0.0,
-       "roads_km": 0.6,
+       "roads_km": 0.4,
        "rail_km": 0.0
       },
       "high": {
-       "people": 12125,
-       "cropland_km2": 1.9,
-       "builtup_km2": 0.75,
-       "roads_km": 3.4,
-       "rail_km": 0.2
+       "people": 7761,
+       "cropland_km2": 1.7,
+       "builtup_km2": 0.78,
+       "roads_km": 2.3,
+       "rail_km": 0.0
       }
      },
      "Thiruvallur": {
       "low": {
-       "people": 3263,
-       "cropland_km2": 1.0,
+       "people": 2102,
+       "cropland_km2": 0.8,
        "builtup_km2": 0.0,
-       "roads_km": 1.4,
-       "rail_km": 0.1
+       "roads_km": 1.0,
+       "rail_km": 0.0
       },
       "high": {
-       "people": 19897,
-       "cropland_km2": 9.3,
-       "builtup_km2": 0.12,
-       "roads_km": 12.7,
-       "rail_km": 0.6
+       "people": 14433,
+       "cropland_km2": 6.8,
+       "builtup_km2": 0.07,
+       "roads_km": 9.7,
+       "rail_km": 0.5
       }
      }
     }
@@ -2092,7 +2092,7 @@
    ],
    "sar": "sar/T149_2026-12-21.webp",
    "obs": {
-    "granule": "NISAR_L2_UR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_F_F_J_001",
+    "granule": "NISAR_L2_PR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_N_F_J_001",
     "direction": "Descending",
     "frame": 82,
     "polarisations": [
@@ -2102,51 +2102,51 @@
      "VV"
     ],
     "native_resolution": "20 m",
-    "product": "NISAR L2 GCOV Urgent Response (low-latency), frequency A",
-    "product_type": "UR",
+    "product": "NISAR L2 GCOV (provisional v1), frequency A",
+    "product_type": "PR",
     "quantity": "RTC \u03b3\u2070 (terrain-flattened backscatter), dB",
     "processing": "20 m grid, 5\u00d75 Lee filter",
-    "asf_url": "https://search.asf.alaska.edu/#/?searchType=List%20Search&searchList=NISAR_L2_UR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_F_F_J_001"
+    "asf_url": "https://search.asf.alaska.edu/#/?searchType=List%20Search&searchList=NISAR_L2_PR_GCOV_038_149_D_082_2005_QPDH_A_20261221T131102_20261221T131137_P05036_N_F_J_001"
    },
    "prob_hist": {
     "bins": 20,
     "km2": [
-     2194.2,
-     96.0,
-     38.2,
-     19.7,
-     16.7,
-     14.4,
-     6.3,
-     5.3,
+     2176.8,
+     103.3,
+     41.1,
+     22.0,
+     20.1,
+     17.2,
+     7.9,
      6.6,
-     23.3,
-     36.6,
+     7.6,
+     24.4,
+     31.4,
      2.3,
-     2.1,
      2.0,
-     1.9,
-     1.9,
+     1.8,
+     1.7,
+     1.7,
+     1.8,
      2.1,
-     2.3,
-     2.8,
-     2.4
+     2.6,
+     2.1
     ],
-    "confident_share": 0.173
+    "confident_share": 0.177
    },
    "ev3": "ev/T149_2026-12-21_3.png",
    "live": {
     "acquired": "2026-12-21T13:11:02Z",
-    "available": "2026-12-21T23:59:31Z",
-    "processing_end": "2026-12-22T02:46:51Z",
+    "available": "2026-12-23T13:20:29Z",
+    "processing_end": "2026-12-23T19:05:25Z",
     "latency_h": {
-     "acquired_to_available": 10.81,
+     "acquired_to_available": 48.16,
      "acquired_to_first_product": 10.81,
-     "available_to_detected": 2.71,
+     "available_to_detected": 5.71,
      "processing": 0.04,
-     "acquired_to_map": 13.6
+     "acquired_to_map": 53.91
     },
-    "product": "UR"
+    "product": "PR"
    }
   },
   {
